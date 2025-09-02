@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth; /* enables smooth scroll */
+}
+
+body {
+    font-size: 18px;
+    background: #fff;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #f0f0f0;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 200px;
+}
+
+.logo {
+    text-decoration: none;
+    color: blueviolet;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 1.8em;
+}
+
+.navigation a {
+    color: blueviolet;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    padding-left: 30px;
+}
+
+.navigation a:hover {
+    color: black;
+}
+
+/* Sections */
+section {
+    padding: 100px 200px;
+}
+
+/* Main Hero Section */
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 200px;
+    padding-top: 120px;
+    background: url('images/back.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    margin-bottom: 80px;
+}
+
+.main h2 {
+    color: white;
+    font-size: 2em;
+    font-weight: 500;
+}
+
+.main h2 span {
+    display: inline-block;
+    margin-top: 10px;
+    color: blueviolet;
+    font-size: 3em;
+    font-weight: 600;
+}
+
+.main h3 {
+    color: white;
+    font-size: 1.6em;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    color: white;
+    background-color: blueviolet;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 600;
+    display: inline-block;
+    padding: 0.8em 1.6em;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    transition: 0.3s ease;
+}
+
+.main-button:hover {
+    background: rgb(90, 27, 149);
+    transform: scale(1.05);
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5em;
+    padding-right: 20px;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: blueviolet;
+}
+
+/* About Me Section */
+.about {
+    background: #fafafa;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    padding: 60px 50px;
+    max-width: 900px;
+    margin: 0 auto 100px auto;
+    position: relative;
+    border-left: 8px solid blueviolet;
+}
+
+.about .title {
+    color: blueviolet;
+    font-size: 2.2em;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.about-content p {
+    font-size: 1.05em;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+    padding: 0 10px;
+}
+
+/* Services Section */
+.cards {
+    background: #fff;
+    border-radius: 12px;
+    padding: 60px 40px;
+    margin-bottom: 100px;
+}
+
+.cards .title {
+    color: blueviolet;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.content {
+    display: flex;
+    justify-content: center; /* center the cards */
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    width: 18em;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(137,43,226,0.2);
+}
+
+.icon {
+    color: blueviolet;
+    font-size: 3.5em;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.info h3 {
+    color: blueviolet;
+    font-size: 1.3em;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.info ul {
+    list-style-type: disc;
+    text-align: left;
+    padding-left: 20px;
+    color: #444;
+}
+
+.info ul li {
+    font-size: 0.95em;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+/* Contacts Section */
+.contacts {
+    background: #f3f0ff;
+    border-radius: 15px;
+    padding: 60px 50px;
+    max-width: 800px;
+    margin: 0 auto 100px auto;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.contacts .title {
+    color: blueviolet;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+
+.contact-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.2em;
+    color: #333;
+    transition: 0.3s ease;
+}
+
+.contact-item i {
+    color: blueviolet;
+    font-size: 1.5em;
+}
+
+.contact-item a {
+    color: #333;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: blueviolet;
+}

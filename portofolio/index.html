@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="portofolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="#home" class="logo">My Portfolio</a>
+        <nav class="navigation">
+            <a href="#aboutme">About Me</a>
+            <a href="#services">Services</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+    </header>
+
+    <!-- Main Hero Section -->
+    <section class="main" id="home">
+        <div>
+            <h2>Hello, I'm Ziad<br><span>AVE Student</span></h2>
+            <h3>Looking for a working student job</h3>
+            <!-- Button scrolls to Services section -->
+            <a href="#services" class="main-button">View My Services</a>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/ziad-mansour-02b354381/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/ZIAD-waleed"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about" id="aboutme">
+        <h2 class="title">About Me</h2>
+        <div class="about-content">
+            <p>Hello, I'm Ziad Mansour, an Egyptian student at Technische Hochschule Ingolstadt studying Autonomous Vehicle Engineering. I have 3 A-levels including Mathematics and Computer Science. I am skilled in HTML, CSS, JavaScript, Python, C++, OOP, and pseudocode. I am passionate about robotics, software, and web development.</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="cards" id="services">
+        <h2 class="title">Services</h2>
+        <div class="content">
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-globe"></i></div>
+                <div class="info">
+                    <h3>Web Development</h3>
+                    <ul>
+                        <li>Front-End Web Design (HTML, CSS, JS)</li>
+                        <li>Portfolio & Personal Websites</li>
+                        <li>Landing Pages & Animations</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-robot"></i></div>
+                <div class="info">
+                    <h3>Engineering</h3>
+                    <ul>
+                        <li>Robotics & Autonomous Systems Projects</li>
+                        <li>Data Analysis & Visualization (Python)</li>
+                        <li>Simulation Projects in Python/C++</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card">
+                <div class="icon"><i class="fa-solid fa-laptop"></i></div>
+                <div class="info">
+                    <h3>Software Development</h3>
+                    <ul>
+                        <li>Python Scripting & Automation</li>
+                        <li>C++ Projects & Algorithms</li>
+                        <li>JavaScript Mini-Apps</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts" id="contacts">
+        <h2 class="title">Contact Me</h2>
+        <div class="contact-content">
+            <div class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:ziadwaleed990@gmail.com">ziadwaleed990@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+491722043174">+49 172 2043174</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Force scroll to top on page load -->
+    <script>
+        window.scrollTo(0, 0);
+    </script>
+
+</body>
+</html>
